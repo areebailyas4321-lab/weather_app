@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+body {
+  @apply bg-gray-900 text-white;
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Weather Animations */
+@keyframes rain-fall {
+  0% {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+
+  50% {
+    opacity: 1;
+  }
+
+  100% {
+    transform: translateY(100vh);
+    opacity: 0;
+  }
+}
+
+@keyframes snow-fall {
+  0% {
+    transform: translateY(-10px) translateX(-10px);
+    opacity: 0;
+  }
+
+  50% {
+    opacity: 1;
+  }
+
+  100% {
+    transform: translateY(100vh) translateX(10px);
+    opacity: 0;
+  }
+}
+
+@keyframes cloud-move {
+  0% {
+    transform: translateX(-100%);
+  }
+
+  100% {
+    transform: translateX(200%);
+  }
+}
+
+@keyframes pulse-sun {
+  0% {
+    box-shadow: 0 0 40px #fde047, 0 0 80px #f59e0b;
+  }
+
+  50% {
+    box-shadow: 0 0 60px #fde047, 0 0 100px #f59e0b;
+  }
+
+  100% {
+    box-shadow: 0 0 40px #fde047, 0 0 80px #f59e0b;
+  }
+}
+
+.animate-rain {
+  animation: rain-fall 1s linear infinite;
+}
+
+.animate-snow {
+  animation: snow-fall 3s linear infinite;
+}
+
+.animate-cloud-slow {
+  animation: cloud-move 60s linear infinite;
+}
+
+.animate-pulse-sun {
+  animation: pulse-sun 4s ease-in-out infinite;
+}
